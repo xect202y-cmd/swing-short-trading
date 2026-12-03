@@ -1,33 +1,33 @@
 {
   "version": "a215228a",
-  "date": "2026-11-27",
-  "n_stocks": 113,
+  "date": "2026-07-17",
+  "n_stocks": 98,
   "position_frac": 0.2,
   "is": {
-    "n_trades": 982,
-    "win_rate": 44.7,
-    "avg_win": 6.424,
-    "avg_loss": -3.123,
-    "expectancy": 1.145,
-    "profit_factor": 1.66,
-    "max_drawdown": -29.41,
-    "sharpe": 0.238,
-    "trades_per_year": 719.7,
-    "start": "2024-12-11",
-    "end": "2026-04-23"
+    "n_trades": 799,
+    "win_rate": 45.7,
+    "avg_win": 6.387,
+    "avg_loss": -3.122,
+    "expectancy": 1.222,
+    "profit_factor": 1.72,
+    "max_drawdown": -27.33,
+    "sharpe": 0.255,
+    "trades_per_year": 580.9,
+    "start": "2024-07-25",
+    "end": "2025-12-09"
   },
   "oos": {
-    "n_trades": 416,
-    "win_rate": 30.5,
-    "avg_win": 5.972,
-    "avg_loss": -3.102,
-    "expectancy": -0.332,
-    "profit_factor": 0.85,
-    "max_drawdown": -36.31,
-    "sharpe": -0.077,
-    "trades_per_year": 706.2,
-    "start": "2026-04-24",
-    "end": "2026-11-25"
+    "n_trades": 437,
+    "win_rate": 37.1,
+    "avg_win": 6.501,
+    "avg_loss": -3.122,
+    "expectancy": 0.445,
+    "profit_factor": 1.23,
+    "max_drawdown": -24.3,
+    "sharpe": 0.095,
+    "trades_per_year": 738.4,
+    "start": "2025-12-11",
+    "end": "2026-07-15"
   },
-  "gap": -1.477
+  "gap": -0.777
 }
